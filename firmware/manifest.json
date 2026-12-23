@@ -3,13 +3,13 @@
   "device": "yandexstation_2",
   "version": "2.0.28",
   "autonomous": true,
-  "changelog": "Экспериментальная сборка voice7 для Макса. Шумоподавление диалога, плавный переход VQE/NLMS, быстрое распознавание. Голосовые ресурсы в поставку не входят.",
-  "buildTimeUtc": "2026-12-23T19:38:48Z",
+  "changelog": "Экспериментальная сборка voice8 для Макса. Линейный захват PDM без перекачки гейна, защита NLMS от клиппинга, фикс двойного перебивания, низкий NS2. Голосовые ресурсы в поставку не входят.",
+  "buildTimeUtc": "2026-12-23T20:05:17Z",
   "files": {
     "daemon": {
       "fileName": "openstationd",
-      "size": 14756016,
-      "sha256": "34916eaf54debbc11bd35721fe2b5d849be94762932a0c94b49ccfb1964bc416"
+      "size": 14755472,
+      "sha256": "3a5ffc2cafca9bc2a369f3ed5a385e56d53f22408412bacf27c115852c71deef"
     },
     "launcher": {
       "fileName": "OpenStationLauncher.apk",
