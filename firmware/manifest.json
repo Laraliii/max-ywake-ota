@@ -4,12 +4,12 @@
   "version": "2.0.28",
   "autonomous": true,
   "changelog": "Экспериментальная сборка для Макса. Два локальных детектора и VQE. Голосовые ресурсы в поставку не входят.",
-  "buildTimeUtc": "2026-12-23T18:35:58Z",
+  "buildTimeUtc": "2026-12-23T18:46:48Z",
   "files": {
     "daemon": {
       "fileName": "openstationd",
       "size": 14755632,
-      "sha256": "2ab0429fd360445627d88656511b167bf3a8229959221f5fbdf11e741aedf2c0"
+      "sha256": "6206d5e4c850ba6e5744bcca93932d456110cee6ffef30dadd9a16cb83749613"
     },
     "launcher": {
       "fileName": "OpenStationLauncher.apk",
