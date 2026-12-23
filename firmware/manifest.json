@@ -1,0 +1,33 @@
+{
+  "name": "OpenStation Max",
+  "device": "yandexstation_2",
+  "version": "2.0.28",
+  "autonomous": true,
+  "changelog": "Экспериментальная сборка для Макса. Два локальных детектора и VQE. Голосовые ресурсы в поставку не входят.",
+  "buildTimeUtc": "2026-12-23T16:09:24Z",
+  "files": {
+    "daemon": {
+      "fileName": "openstationd",
+      "size": 14755984,
+      "sha256": "adaa56df8940dd54ac829029d8312c903dbb71af484f48b5325492c6e4787fa1"
+    },
+    "launcher": {
+      "fileName": "OpenStationLauncher.apk",
+      "size": 30602336,
+      "sha256": "7643d320915711c1b45ac79896ad885a1694ed911413fb2d50cf93e406362bb6",
+      "url": "https://github.com/Olegu621/OPENSTATION/releases/download/v2.0.28/OpenStationLauncher.apk"
+    },
+    "ime": {
+      "fileName": "OpenStationIME.apk",
+      "size": 875975,
+      "sha256": "2f4973d10704ebbddce6be8efffa18b14ee9b4b24385290db51af42e491249bd",
+      "url": "https://github.com/Olegu621/OPENSTATION/releases/download/v2.0.28/OpenStationIME.apk"
+    },
+    "bootanimation": {
+      "fileName": "bootanimation.zip",
+      "size": 6709382,
+      "sha256": "8fa9b41c8cefc5597c87f4bec33eb7dfa6889fea0b9a327ae6c8a3b4aa8c0b86",
+      "url": "https://github.com/Olegu621/OPENSTATION/releases/download/v2.0.28/bootanimation.zip"
+    }
+  }
+}
